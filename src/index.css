@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+/* 這裡可以直接定義截圖中的顏色變數，方便後續維護 */
+@theme {
+  --color-audit-orange: #f39800;
+  --color-audit-green: #72b63e;
+  --color-audit-blue: #3b5998;
+}
+
+body {
+  margin: 0;
+  background-color: #f3f4f6;
+}
